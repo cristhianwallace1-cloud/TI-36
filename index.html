@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS  -->
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <!-- CSS responsivo -->
+    <link rel="stylesheet" href="./assets/css/media.css">
+
+    <!-- LOGO  -->
+    <link rel="stylesheet" href="./assets/img/logoTi36.png">
+
+    <!-- FONTE  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- BOXIcons -->
+    <!-- Basic Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/basic/boxicons.min.css" rel="stylesheet">
+    <!-- Filled Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/filled/boxicons-filled.min.css" rel="stylesheet">
+    <!-- Brand Icons -->
+    <link href="https://cdn.boxicons.com/3.0.8/fonts/brands/boxicons-brands.min.css" rel="stylesheet">
+    <!-- Link do boxIcons (CDN público jsDelivr) -->
+    <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+
+    <title>TI - 36</title>
+</head>
+
+<body>
+
+    <!-- header>.container>img+nav>a*4  -->
+    <header>
+        <div class="container">
+            <img src="/assets/img/logoTi36.png" alt="">
+            <nav>
+                <a href="">Home</a>
+                <a href="">Serviços </a>
+                <a href="">Agencias </a>
+                <a href="">Contatos </a>
+            </nav>
+
+            <!-- Icone do menu hamburger, so aparece no celular -->
+             <i class='bx bx-menu' id="'menu-icon"></i>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- section#home>.container>.home-txt+figure  -->
+        <section id="home">
+            <div class="container">
+
+                <div class="home-txt">
+                    <h1>TI - 36 <span id="autodigit"> </span></h1>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+
+                    <a href="">
+                        <button>Ver Mais</button>
+                    </a>
+                </div>
+                <figure>
+                    <img src="./assets/img/logoTi36.png" alt="">
+
+
+                </figure>
+            </div>
+        </section>
+
+        <!-- section#agencias>h2.titulo+.container -->
+
+        <section id="agencias">
+            <h2 class="titulo">Agencias</h2>
+            <div class="container">
+
+                <swiper-container class="mySwiper" init="false">
+
+                    <!-- AGENCIA ALEEH STUDIOS  -->
+
+                    <swiper-slide class="card-agencias" id="aleStudios">
+
+                        <img src="./assets/img/ALEEHSTUDIOS.png" alt="">
+
+                        <h3>ALEEH STUDIOS</h3>
+
+                        <a href="">
+                            <button>Ver Mais</button>
+                        </a>
+
+                    </swiper-slide>
+
+
+                    <!-- c3 Tech  -->
+
+                    <swiper-slide class="card-agencias" id="c3Tech">
+
+                        <img src="./assets/img//C3TECH.png" alt="">
+
+                        <h3>c3 Tech</h3>
+
+                        <a href="">
+                            <button>Ver Mais</button>
+                        </a>
+
+                    </swiper-slide>
+
+
+
+                    <!-- NOVOPIXEL  -->
+
+                    <swiper-slide class="card-agencias" id="novoPixel">
+
+                        <img src="./assets/img/NOVOPIXEL.png" alt="">
+
+                        <h3>novoPixel</h3>
+
+                        <a href="">
+                            <button>Ver Mais</button>
+                        </a>
+
+                    </swiper-slide>
+
+
+
+
+                    <!-- AGENCIA TECHFIRE  -->
+
+                    <swiper-slide class="card-agencias" id="TechFire">
+
+                        <img src="./assets/img/TECHFIRE.png" alt="">
+
+                        <h3>TechFire</h3>
+
+                        <a href="">
+                            <button>Ver Mais</button>
+                        </a>
+
+                    </swiper-slide>
+
+
+
+                    <!-- AGENCIA TECNEW  -->
+
+                    <swiper-slide class="card-agencias" id="tecNew">
+
+                        <img src="./assets/img/TECNEW.png" alt="">
+
+                        <h3>techNew</h3>
+
+                        <a href="">
+                            <button>Ver Mais</button>
+                        </a>
+
+                    </swiper-slide>
+
+
+
+                    <!-- AGENCIA THINKODE  -->
+
+                    <swiper-slide class="card-agencias" id="thinKode">
+
+                        <img src="./assets/img/THINKODE.jpg" alt="thinkode">
+
+                        <h3>thinKode</h3>
+
+                        <a href="">
+                            <button>Ver Mais</button>
+                        </a>
+
+                    </swiper-slide>
+
+                    <!-- AGENCIA LIVESCREEN  -->
+                    <swiper-slide class="card-agencias" id="LiveScreen">
+
+                        <img src="./assets/img/LIVESCREEN.jpg" alt="">
+
+                        <h3>LiveScreen</h3>
+
+                        <a href="">
+                            <button>Ver Mais</button>
+                        </a>
+
+                    </swiper-slide>
+
+
+
+
+
+            </div>
+        </section>
+
+        <!-- section#sobre>h2.titulo+.container>figure+.sobre-text -->
+
+        <section id="sobre">
+            <h2 class="titulo"> Sobre Nos
+                <hr>
+            </h2>
+            <div class="container">
+                <figure>
+
+                    <!-- imagen da web -->
+                    <img src="https://www.sp.senac.br/visitavirtual/Sao_Miguel_Paulista/smp.jpg" alt="">
+
+                </figure>
+
+                <div class="sobre-text">
+                    <h3>Tecnico em informatica
+                        <hr>
+                    </h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur expedita odit recusandae iste
+                        nulla nobis voluptatem unde iusto, eaque reiciendis, quisquam voluptate adipisci ullam odio
+                        doloremque eligendi earum ipsam natus dolorem atque sunt qui molestias ad deserunt. Quo quam est
+                        excepturi nemo. Rem vero facere commodi! Provident placeat vel aut!</p>
+                </div>
+            </div>
+        </section>
+
+
+
+    </main>
+
+    <footer>
+        <!-- .container>.footer-logo+.footer-icons -->
+        <div class="container">
+            <div class="footer-logo">
+                <img src="./assets/img/logoTi36.png" alt="">
+                <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam numquam quasi alias?</p>
+            </div>
+            <div class="footer-icons">
+                <h3>Redes socias</h3>
+                <div class="icons">
+
+                    <i class="bx bxl-instagram"></i>
+                    <i class="bx bxl-facebook"></i>
+                    <i class="bx bxl-twitter"></i>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </footer>
+
+
+
+
+
+    <!-- Link do script do Swiper  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle."></script>
+
+    <!-- Link do carrosel  -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-element-bundle.min.js"></script>
+
+    <!-- link para meu script  -->
+    <script src="./assets/js/script.js"></script>
+
+</body>
+
+</html>
